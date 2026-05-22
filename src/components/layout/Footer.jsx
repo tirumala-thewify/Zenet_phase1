@@ -59,8 +59,9 @@ function Footer({ onOpenPrivacyPreferences }) {
               <h4 className="text-lg font-semibold text-slate-950">Quick Links</h4>
               <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
                 {footerLinks.map((link) => (
-                  <SmartLink key={link.to} className="text-slate-700 transition hover:translate-x-1 hover:text-slate-950" to={link.to}>
-                    {link.label}
+                  <SmartLink key={link.to} className="hover-shimmer-link text-slate-700 hover:text-slate-950 focus-visible:text-slate-950" to={link.to}>
+                    <span>{link.label}</span>
+                    <span aria-hidden="true" className="hover-link-arrow">→</span>
                   </SmartLink>
                 ))}
               </div>
@@ -70,8 +71,9 @@ function Footer({ onOpenPrivacyPreferences }) {
               <h4 className="text-lg font-semibold text-slate-950">Plan Links</h4>
               <div className="mt-5 flex flex-col gap-3">
                 {planLinks.map((plan) => (
-                  <SmartLink key={plan} className="text-slate-700 transition hover:translate-x-1 hover:text-slate-950" to="/plans">
-                    {plan}
+                  <SmartLink key={plan} className="hover-shimmer-link text-slate-700 hover:text-slate-950 focus-visible:text-slate-950" to="/plans">
+                    <span>{plan}</span>
+                    <span aria-hidden="true" className="hover-link-arrow">→</span>
                   </SmartLink>
                 ))}
               </div>

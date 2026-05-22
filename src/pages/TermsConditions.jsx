@@ -164,17 +164,17 @@ function TermsConditions() {
                 return (
                   <article
                     key={section.title}
-                    className="overflow-hidden rounded-[1.75rem] border border-slate-200/80 bg-white/90 shadow-[0_22px_60px_-45px_rgba(15,23,42,0.24)] transition duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-[0_28px_80px_-42px_rgba(15,23,42,0.3)]"
+                    className="soft-accent-card overflow-hidden rounded-[1.75rem] border border-slate-200/80 bg-white/90 shadow-[0_22px_60px_-45px_rgba(15,23,42,0.24)] transition duration-300 hover:-translate-y-1 hover:border-rose-200/80 hover:shadow-[0_28px_80px_-42px_rgba(15,23,42,0.3)]"
                   >
                     <button
                       aria-controls={`terms-section-${index}`}
                       aria-expanded={isOpen}
-                      className="group flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition duration-300 hover:bg-rose-50/60 sm:px-6"
+                      className="soft-accent-button group flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition duration-300 sm:px-6"
                       onClick={() => setOpenIndex(isOpen ? -1 : index)}
                       type="button"
                     >
-                      <h2 className="text-xl font-semibold text-slate-950 transition duration-300 group-hover:text-slate-950 sm:text-2xl">{section.title}</h2>
-                      <span className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-slate-100 text-slate-700 transition duration-300 group-hover:scale-110 group-hover:border-slate-300 group-hover:bg-slate-200/70 group-hover:text-slate-900">
+                      <h2 className="text-xl font-semibold text-slate-950 transition duration-300 group-hover:translate-x-1 sm:text-2xl">{section.title}</h2>
+                      <span className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-slate-100 text-slate-700 transition duration-300 group-hover:scale-105 group-hover:border-rose-200 group-hover:bg-gradient-to-br group-hover:from-rose-50 group-hover:to-cyan-50 group-hover:text-rose-500">
                         <span className="absolute h-0.5 w-4 rounded-full bg-current" />
                         <span
                           className={`absolute h-4 w-0.5 rounded-full bg-current transition duration-300 ${isOpen ? 'scale-y-0 rotate-90' : 'scale-y-100 rotate-0'}`}
@@ -225,11 +225,13 @@ function TermsConditions() {
             </div>
 
             <div className="mt-8 flex flex-wrap gap-4 text-sm font-medium">
-              <Link className="text-slate-950 transition hover:text-slate-950" to="/privacy-policy">
-                View Privacy Policy
+              <Link className="hover-shimmer-link legal-inline-link text-slate-950" to="/privacy-policy">
+                <span>View Privacy Policy</span>
+                <span aria-hidden="true" className="hover-link-arrow">→</span>
               </Link>
-              <Link className="text-slate-950 transition hover:text-slate-950" to="/contact">
-                Contact Zennet
+              <Link className="hover-shimmer-link legal-inline-link text-slate-950" to="/contact">
+                <span>Contact Zennet</span>
+                <span aria-hidden="true" className="hover-link-arrow">→</span>
               </Link>
             </div>
           </motion.div>
