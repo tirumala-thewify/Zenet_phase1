@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { FaBolt, FaHeadset, FaShieldHalved, FaTowerBroadcast } from 'react-icons/fa6'
-import networkTeamImage from '../../assets/images/about/about-network-team.png'
-import serverRoomImage from '../../assets/images/about/about-server-room.png'
+import networkTeamImage from '../../assets/images/about/about-network-team.jpg'
+import serverRoomImage from '../../assets/images/about/about-server-room.jpg'
 import AnimatedIcon from '../ui/AnimatedIcon'
 import SectionTitle from '../ui/SectionTitle'
 
