@@ -84,7 +84,7 @@ function Footer({ onOpenPrivacyPreferences }) {
               <div className="mt-5 space-y-3 text-slate-700">
                 <a className="inline-flex transition hover:text-slate-950" href={contactDetails.phoneHref}>
                   {contactDetails.phoneDisplay}
-                </a>
+                </a> <br></br>
                 <a className="inline-flex transition hover:text-slate-950" href={contactDetails.emailHref}>
                   {contactDetails.email}
                 </a>

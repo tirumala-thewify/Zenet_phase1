@@ -85,7 +85,7 @@ function PlanCard({ plan, billingPeriod = 'monthly', index = 0, disableLift = fa
             ))}
           </ul>
           <Button
-            to={`/contact?plan=${encodeURIComponent(plan.name)}`}
+            to={`/contact?plan=${encodeURIComponent(plan.name)}#apply-now`}
             variant="primary"
             className="mt-1 w-full gap-2 py-2"
           >
